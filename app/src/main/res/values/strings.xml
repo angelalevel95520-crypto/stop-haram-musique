@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Stop Haram Musique</string>
+    <string name="acc_desc">Note les sites ouverts dans le navigateur, pour que le parent puisse les voir. La liste reste dans ce téléphone, rien n\'est envoyé, et elle s\'efface après 30 jours.</string>
+</resources>
